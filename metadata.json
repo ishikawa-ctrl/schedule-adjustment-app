@@ -1,0 +1,6 @@
+{
+  "name": "日程調整ツール",
+  "description": "候補日程から最大公約数の日程を調整し、決定した日時をそのままGoogleカレンダーに登録できる簡単日程調整アプリ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
